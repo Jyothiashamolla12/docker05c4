@@ -1,5 +1,5 @@
 # Use OpenJDK 11 slim as the base image
-FROM openjdk:11-jdk-slim
+FROM eclipse-temurin:11-jdk
 
 # Set the working directory inside the container
 WORKDIR /APP
